@@ -1,0 +1,20 @@
+{
+  "name": "dijkstar",
+  "package": "Dijkstar",
+  "version": "1.0.0",
+  "title": "مكتبة dijkstar — مكتبة dijkstar للغة APL للغة APL",
+  "description": "مكتبة dijkstar للغة APL. كلمات عربية للغة APL تلف حزمة dijkstar.",
+  "entry": "dijkstar_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Dijkstar"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dijkstar"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dijkstar"
+}
